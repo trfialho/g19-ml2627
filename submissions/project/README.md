@@ -1,0 +1,14 @@
+# Project Kaggle submissions
+
+Prediction files uploaded to Kaggle for the final project.
+
+- Naming: `ML_Group_XX_VersionYY.csv` (a new version number for every upload).
+- Format: columns `ID,repeat_purchase_90d`, all 986 test IDs once, values 0 or 1,
+  no index column.
+- The file selected as the final Kaggle submission must be reproducible by the
+  delivered notebook; its version is recorded below.
+
+Final selected submission: _to be filled in_
+
+| Version | Model / change | Leaderboard score |
+|---|---|---|
