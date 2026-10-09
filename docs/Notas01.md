@@ -1,6 +1,5 @@
 *Meta Data*
-ID - corresponde a uma compra
-customer_id - corresponde a um cliente
+
 
 *Conclusões*
 customer_id - não pode ser feature
@@ -14,3 +13,16 @@ não exitem customer_ids em falta
 Valores negativos
 Eliminar linhas que estão todas nulas
 Retirar das colunas as funções do excel e os textos a mais
+Passar datas de string para float
+?Mudar nome das colunas para Ingles?
+ Colunas que deveriam ser sp int mas sao floats:
+- N_Detalhes
+- invoice_count_current_purchase
+- prior_purchase_count
+- purchase_count_30d:
+- purchase_count_90d:
+- purchase_count_180d
+- purchase_count_365d
+- days_since_previous_purchase
+- customer_tenure_days
+- repeat_purchase_90d
