@@ -12,3 +12,4 @@ Final selected submission: _to be filled in_
 
 | Version | Model / change | Leaderboard score |
 |---|---|---|
+| 08 | Equal-weight soft vote of tuned logistic regression, random forest and gradient boosting, with the feature selection vote, threshold 0.5 | 0.79045 |
