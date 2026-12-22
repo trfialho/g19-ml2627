@@ -1,11 +1,7 @@
-# Project notebooks
+# Project notebook
 
-Final project notebook(s) for predicting `repeat_purchase_90d`.
+`work_base.ipynb` is the final project notebook, exactly as submitted on 22 December 2026.
+It runs from start to finish and writes the final Kaggle file,
+`submissions/project/ML_Group_19_Version08.csv`.
 
-Structure follows the required outline: Group Member Contribution, Abstract,
-I. Business Needs, II. Data Exploration and Preprocessing, III. Binary
-Classification and Optimization, IV. Open-Ended Section, V. Deployment.
-
-- Deadline: 22 December 2026, 17:59.
-- The notebook must run from start to finish and reproduce the final Kaggle file.
-- Exploratory work that is not part of the clean notebook is kept separate.
+The working notebooks that led to it are in [`../exploration`](../exploration).
