@@ -8,7 +8,7 @@ Prediction files uploaded to Kaggle for the final project.
 - The file selected as the final Kaggle submission must be reproducible by the
   delivered notebook; its version is recorded below.
 
-Final selected submission: _to be filled in_
+Final selected submission: `ML_Group_19_Version08.csv`
 
 | Version | Model / change | Leaderboard score |
 |---|---|---|
