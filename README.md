@@ -34,3 +34,6 @@ Copied from the final notebook; the numbers in brackets are its sections.
 1. Create the environment with `conda env create -f environment.yml` and activate it with `conda activate machine_learning`.
 2. The course data is not in this repository. Create a folder called `data` next to this file, with `train.csv`, `test.csv`, `clientes.csv` and `sample_submission.csv`.
 3. Open the final notebook and run all cells in order. A full run takes between 45 minutes and one hour.
+
+## Use of AI
+We used AI assistants (large language models) throughout this project, and each member chose their own tools. They helped us plan the work, review the notebook and find errors. They also wrote or edited parts of the code and of the text, including the abstract and the conclusions. We chose the methods, the final model and the open-ended question, and checked the results against the notebook's outputs. Many of the commits made with AI help name the tool as co-author.
